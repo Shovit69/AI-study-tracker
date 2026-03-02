@@ -1,0 +1,17 @@
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif}
+body{background:#f6f8fb;color:#0f1724;margin:0;padding:20px}
+.container{max-width:900px;margin:0 auto;background:#fff;border-radius:10px;padding:20px;box-shadow:0 6px 24px rgba(15,23,36,0.08)}
+header h1{margin:0;font-size:1.6rem}
+.subtitle{color:#6b7280;margin:6px 0 16px}
+.controls .input-row,.controls .goal-row{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.controls label{font-size:0.85rem;color:#374151}
+.controls input[type="date"],.controls input[type="number"]{padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+button{background:#2563eb;color:#fff;padding:8px 12px;border:none;border-radius:6px;cursor:pointer}
+button.danger{background:#ef4444}
+.stats{display:flex;gap:12px;margin:12px 0}
+.stat{flex:1;padding:12px;border-radius:8px;background:#f3f4f6;text-align:center}
+.stat .label{font-size:0.85rem;color:#6b7280}
+.value{font-weight:700;font-size:1.1rem;margin-top:6px}
+.chart{margin-top:14px}
+footer{margin-top:14px;color:#6b7280;text-align:center}
+@media (max-width:640px){.controls .input-row,.controls .goal-row{flex-direction:column;align-items:stretch}}
